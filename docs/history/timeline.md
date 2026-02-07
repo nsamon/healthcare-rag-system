@@ -23,3 +23,4 @@
 - 2024-10-06: feat: add citation generation
 - 2024-11-05: fix: resolve chunking issue
 - 2024-12-05: test: add evaluation benchmarks
+- 2025-01-04: feat: implement hybrid search
