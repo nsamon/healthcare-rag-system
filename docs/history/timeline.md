@@ -6,3 +6,4 @@
 - 2023-05-15: feat: implement document parser
 - 2023-06-14: refactor: improve pipeline architecture
 - 2023-07-14: feat: implement document parser
+- 2023-08-13: feat: implement hybrid search
