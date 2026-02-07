@@ -14,3 +14,4 @@
 - 2024-01-10: feat: enhance RAG retrieval
 - 2024-02-09: test: add evaluation benchmarks
 - 2024-03-10: feat: enhance RAG retrieval
+- 2024-04-09: feat: add citation generation
