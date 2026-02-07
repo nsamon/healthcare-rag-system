@@ -12,3 +12,4 @@
 - 2023-11-11: fix: resolve chunking issue
 - 2023-12-11: feat: enhance RAG retrieval
 - 2024-01-10: feat: enhance RAG retrieval
+- 2024-02-09: test: add evaluation benchmarks
