@@ -20,3 +20,4 @@
 - 2024-07-08: perf: improve response latency
 - 2024-08-07: perf: optimize embedding generation
 - 2024-09-06: perf: improve response latency
+- 2024-10-06: feat: add citation generation
