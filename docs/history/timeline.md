@@ -13,3 +13,4 @@
 - 2023-12-11: feat: enhance RAG retrieval
 - 2024-01-10: feat: enhance RAG retrieval
 - 2024-02-09: test: add evaluation benchmarks
+- 2024-03-10: feat: enhance RAG retrieval
