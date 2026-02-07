@@ -17,3 +17,4 @@
 - 2024-04-09: feat: add citation generation
 - 2024-05-09: perf: improve response latency
 - 2024-06-08: feat: add citation generation
+- 2024-07-08: perf: improve response latency
