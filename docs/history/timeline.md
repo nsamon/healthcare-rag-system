@@ -8,3 +8,4 @@
 - 2023-07-14: feat: implement document parser
 - 2023-08-13: feat: implement hybrid search
 - 2023-09-12: perf: optimize embedding generation
+- 2023-10-12: perf: optimize embedding generation
