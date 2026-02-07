@@ -2,3 +2,4 @@
 
 - 2023-02-14: feat: implement document parser
 - 2023-03-16: feat: implement document parser
+- 2023-04-15: test: add evaluation benchmarks
