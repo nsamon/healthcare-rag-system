@@ -9,3 +9,4 @@
 - 2023-08-13: feat: implement hybrid search
 - 2023-09-12: perf: optimize embedding generation
 - 2023-10-12: perf: optimize embedding generation
+- 2023-11-11: fix: resolve chunking issue
