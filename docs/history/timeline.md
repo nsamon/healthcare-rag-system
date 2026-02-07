@@ -10,3 +10,4 @@
 - 2023-09-12: perf: optimize embedding generation
 - 2023-10-12: perf: optimize embedding generation
 - 2023-11-11: fix: resolve chunking issue
+- 2023-12-11: feat: enhance RAG retrieval
